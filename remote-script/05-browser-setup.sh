@@ -17,10 +17,10 @@ echo "-- installing browser runtime                                         --"
 echo "------------------------------------------------------------------------"
 
 # An LTS of the Node.js major bundled by the Playwright version below.
-NODE_VERSION="${NODE_VERSION:-26.13.1}"
+NODE_VERSION="${NODE_VERSION:-26.15.0}"
 # The playwright-core version of the driver, within the window supported by gatling-browser: it pins the Chrome Headless
 # Shell revision, which the driver doesn't download as PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD is set.
-PLAYWRIGHT_VERSION="${PLAYWRIGHT_VERSION:-1.65.1}"
+PLAYWRIGHT_VERSION="${PLAYWRIGHT_VERSION:-1.65.2}"
 
 readonly NODE_HOME=/opt/node
 readonly DRIVER_DIR=/opt/playwright-driver
