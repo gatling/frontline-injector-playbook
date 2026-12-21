@@ -17,7 +17,7 @@ jobs:
       - name: Setup Packer
         uses: hashicorp-contrib/setup-packer@f3a1552a94a787a7bbc433141a8f62336f72a61d # v4.0.0
         with:
-            packer-version: '1.11.2'
+            packer-version: '1.16.3'
 
       - name: Build image from template
         run: cd packer; packer init gcp-x86-graal.pkr.hcl
